@@ -1,0 +1,1001 @@
+﻿No,Category,Question
+1,Account,How can I open a savings account?
+2,Account,What documents are required to open a savings account?
+3,Account,What is the minimum balance for a savings account?
+4,Account,How can I open a salary account?
+5,Account,What is a zero balance account?
+6,Account,How can I close my savings account?
+7,Account,How can I check my account balance?
+8,Account,How can I update my mobile number in my account?
+9,Account,How can I change my registered address?
+10,Account,How can I add a nominee to my account?
+11,Account,What is a joint account and how do I open one?
+12,Account,How can I open a minor's savings account?
+13,Account,How can I download my account statement?
+14,Account,What is the difference between a savings and a current account?
+15,Account,How can I open a current account for my business?
+16,Account,What is an inactive or dormant account?
+17,Account,How can I reactivate my dormant account?
+18,Account,How can I convert my savings account to a salary account?
+19,Account,What is the interest rate on a savings account?
+20,Account,How is interest calculated on a savings account?
+21,Account,How can I get a passbook?
+22,Account,How can I link Aadhaar to my bank account?
+23,Account,How can I update my PAN details in my account?
+24,Account,What is a Basic Savings Bank Deposit Account?
+25,Account,How can I get my account number if I forgot it?
+26,Account,What happens if I do not maintain the minimum balance?
+27,Account,How can I get an account balance certificate?
+28,Account,How can I get an interest certificate for my savings account?
+29,Account,How can I get an account verification letter?
+30,Account,How can I change my registered email ID?
+31,Account,How can I change my home branch?
+32,Account,How can I change my name in my account after marriage?
+33,Account,How can I convert my account to a joint account?
+34,Account,How can I remove a joint holder from my account?
+35,Account,What is the difference between a regular and a premium savings account?
+36,Account,What is a women's savings account?
+37,Account,What is a senior citizen savings account?
+38,Account,What is a student savings account?
+39,Account,What is a pension account?
+40,Account,What is a digital savings account?
+41,Account,Can I open a savings account without visiting a branch?
+42,Account,Can I have more than one savings account?
+43,Account,Can NRIs open a savings account in India?
+44,Account,What is the difference between NRE and NRO accounts?
+45,Account,What is an overdraft facility on a savings account?
+46,Account,What is a sweep-in facility?
+47,Account,How many free transactions are allowed in a savings account?
+48,Account,What is a Jan Dhan account?
+49,Account,How can I open a PMJDY account?
+50,Account,How can I temporarily freeze my savings account?
+51,UPI,What should I do if my UPI transaction fails?
+52,UPI,How can I create a UPI ID?
+53,UPI,How can I set up a UPI PIN for the first time?
+54,UPI,How can I reset my forgotten UPI PIN?
+55,UPI,How can I change my UPI PIN?
+56,UPI,What is the daily UPI transaction limit?
+57,UPI,What is the per-transaction UPI limit?
+58,UPI,How can I link my bank account to UPI?
+59,UPI,How can I add multiple bank accounts to one UPI app?
+60,UPI,What should I do if money is deducted but not received by the beneficiary in UPI?
+61,UPI,How long does a UPI refund take for a failed transaction?
+62,UPI,How can I send money using a mobile number on UPI?
+63,UPI,How can I send money to a UPI ID?
+64,UPI,How can I scan a QR code to pay using UPI?
+65,UPI,Can I use UPI without internet?
+66,UPI,What is UPI 123PAY for feature phones?
+67,UPI,How can I use USSD to make UPI payments?
+68,UPI,How can I block my UPI ID if my phone is lost?
+69,UPI,How can I deregister from UPI?
+70,UPI,What should I do if I sent money to the wrong UPI ID?
+71,UPI,How can I raise a UPI dispute?
+72,UPI,What is a UPI collect request and is it safe?
+73,UPI,How can I set up UPI AutoPay for subscriptions?
+74,UPI,How can I cancel a UPI AutoPay mandate?
+75,UPI,How can I check my UPI transaction history?
+76,UPI,What is a UPI reference number (UTR)?
+77,UPI,"Why does UPI show ""bank server down""?"
+78,UPI,Why is my UPI payment stuck in pending status?
+79,UPI,How can I use UPI with a credit card?
+80,UPI,What is UPI Lite and how does it work?
+81,UPI,How can I register for UPI using my debit card?
+82,UPI,Why is my UPI registration failing?
+83,UPI,Can NRIs use UPI?
+84,UPI,Is there any charge for UPI transactions?
+85,UPI,How can I change my default bank account in UPI?
+86,UPI,How can I receive money through a UPI QR code for my shop?
+87,UPI,How can I make a UPI payment to a merchant?
+88,UPI,What should I do if I receive a fraudulent UPI payment request?
+89,UPI,How can I report a UPI scam?
+90,UPI,"Why am I getting ""transaction limit exceeded"" in UPI?"
+91,UPI,How can I increase my UPI transaction limit?
+92,UPI,Can I use the same UPI ID on two phones?
+93,UPI,How can I change my UPI ID?
+94,UPI,What is a UPI handle?
+95,UPI,How can I pay my electricity bill via UPI?
+96,UPI,How can I enable biometric authentication in UPI?
+97,UPI,What is the difference between UPI and IMPS?
+98,UPI,How can I use UPI for international payments?
+99,UPI,How can I split bills using UPI?
+100,UPI,How can I schedule a UPI payment?
+101,ATM,What should I do if my ATM card is blocked?
+102,ATM,How can I get a new ATM card?
+103,ATM,How can I activate my new ATM card?
+104,ATM,How can I generate or change my ATM PIN?
+105,ATM,What should I do if I forgot my ATM PIN?
+106,ATM,What is the daily ATM withdrawal limit?
+107,ATM,How can I increase my ATM withdrawal limit?
+108,ATM,How many free ATM transactions do I get per month?
+109,ATM,What are the charges for using another bank's ATM?
+110,ATM,What should I do if the ATM did not dispense cash but money was debited?
+111,ATM,How long does it take to get a refund for a failed ATM transaction?
+112,ATM,How can I block my ATM card if it is lost?
+113,ATM,What should I do if my card is stuck inside the ATM?
+114,ATM,How can I do a cardless cash withdrawal from an ATM?
+115,ATM,How can I deposit cash in a cash deposit machine?
+116,ATM,How can I deposit a cheque through an ATM?
+117,ATM,How can I check my balance at an ATM?
+118,ATM,How can I get a mini statement from an ATM?
+119,ATM,"Why does the ATM say ""invalid PIN""?"
+120,ATM,How many wrong PIN attempts will block my ATM card?
+121,ATM,How can I unblock my ATM card after wrong PIN attempts?
+122,ATM,What is the validity period of an ATM card?
+123,ATM,How can I renew my expired ATM card?
+124,ATM,How can I get a replacement for my damaged ATM card?
+125,ATM,What is the annual maintenance charge for an ATM card?
+126,ATM,Can I use my ATM card abroad?
+127,ATM,How can I enable international usage on my ATM card?
+128,ATM,How can I set transaction limits on my ATM card?
+129,ATM,How can I switch off online usage on my ATM card?
+130,ATM,Can I withdraw money from an ATM without a card?
+131,ATM,How can I find the nearest ATM?
+132,ATM,What is the minimum amount I can withdraw from an ATM?
+133,ATM,What denominations of notes can I withdraw from an ATM?
+134,ATM,Why was my ATM transaction declined?
+135,ATM,"What does ""exceeds withdrawal limit"" mean on an ATM?"
+136,ATM,How can I change my ATM PIN through net banking?
+137,ATM,How can I change my ATM PIN through SMS?
+138,ATM,Can someone else withdraw money using my ATM card?
+139,ATM,How can I authorise someone else to use my ATM card?
+140,ATM,What should I do if an ATM gave me torn notes?
+141,ATM,What should I do if I find a skimming device on an ATM?
+142,ATM,How can I link my ATM card to a new account?
+143,ATM,What is the difference between a debit card and an ATM card?
+144,ATM,Is it safe to use ATMs at night?
+145,ATM,How can a visually impaired person use an ATM?
+146,ATM,How can I register my mobile number for ATM transaction alerts?
+147,ATM,What is a white-label ATM?
+148,ATM,How can I withdraw money from an ATM using Aadhaar (AePS)?
+149,ATM,How can I make a UPI cash withdrawal at an ATM?
+150,ATM,What should I do if my ATM card was swallowed by the machine?
+151,Loans,How can I apply for a personal loan?
+152,Loans,What documents are required for a personal loan?
+153,Loans,What is the eligibility criteria for a personal loan?
+154,Loans,What is the current interest rate on personal loans?
+155,Loans,How is the personal loan EMI calculated?
+156,Loans,What is the maximum personal loan amount I can get?
+157,Loans,What is the minimum salary required for a personal loan?
+158,Loans,How long does it take to get a personal loan approved?
+159,Loans,How can I check my loan application status?
+160,Loans,Can I get a personal loan without a salary slip?
+161,Loans,What is a pre-approved loan offer?
+162,Loans,What is the processing fee on a loan?
+163,Loans,What is the loan tenure and how can I choose it?
+164,Loans,How can I prepay my personal loan?
+165,Loans,What are the foreclosure charges on a loan?
+166,Loans,How can I close my loan early?
+167,Loans,How can I get a loan NOC after repayment?
+168,Loans,How can I check my loan outstanding balance?
+169,Loans,How can I download my loan statement?
+170,Loans,How can I change my EMI date?
+171,Loans,What happens if I miss an EMI payment?
+172,Loans,What are the late payment charges on loan EMIs?
+173,Loans,How does my CIBIL score affect loan approval?
+174,Loans,What CIBIL score is needed for a personal loan?
+175,Loans,How can I improve my chances of loan approval?
+176,Loans,What is the difference between fixed and floating interest rates?
+177,Loans,What is a loan against a fixed deposit?
+178,Loans,How can I get a gold loan?
+179,Loans,What is the interest rate for a gold loan?
+180,Loans,How can I apply for a two-wheeler loan?
+181,Loans,How can I apply for a car loan?
+182,Loans,What is a top-up loan?
+183,Loans,How can I transfer my loan to another bank?
+184,Loans,What is a loan balance transfer?
+185,Loans,How can I add a co-applicant to my loan?
+186,Loans,What is a guarantor and what are their responsibilities?
+187,Loans,How can I get a loan for my small business?
+188,Loans,What is the MUDRA loan scheme?
+189,Loans,How can I apply for a loan through net banking?
+190,Loans,Can I get a loan through the mobile app?
+191,Loans,What is the difference between a secured and an unsecured loan?
+192,Loans,What is a moratorium period on a loan?
+193,Loans,How can I restructure my loan?
+194,Loans,How can I reduce my EMI burden?
+195,Loans,What is the loan-to-value ratio?
+196,Loans,What is a loan against property?
+197,Loans,How can I get an instant loan online?
+198,Loans,What is EMI auto-debit and how do I set it up?
+199,Loans,How can I cancel a loan application?
+200,Loans,What is the difference between flat and reducing balance interest?
+201,Net Banking,How can I reset my banking password?
+202,Net Banking,How can I register for net banking?
+203,Net Banking,How can I activate net banking for the first time?
+204,Net Banking,What should I do if I forgot my net banking user ID?
+205,Net Banking,How can I unlock my net banking account after too many failed attempts?
+206,Net Banking,How can I change my net banking password?
+207,Net Banking,What are the password rules for net banking?
+208,Net Banking,How can I set a transaction password?
+209,Net Banking,How can I add a beneficiary in net banking?
+210,Net Banking,Why does beneficiary activation take time?
+211,Net Banking,How can I delete a beneficiary?
+212,Net Banking,How can I set transfer limits in net banking?
+213,Net Banking,How can I increase my net banking transaction limit?
+214,Net Banking,How can I view my account statement in net banking?
+215,Net Banking,How can I download my statement as a PDF?
+216,Net Banking,How can I check my transaction history online?
+217,Net Banking,How can I update my email ID through net banking?
+218,Net Banking,How can I update my mobile number for net banking OTP?
+219,Net Banking,Why am I not receiving the OTP for net banking?
+220,Net Banking,How can I pay bills through net banking?
+221,Net Banking,How can I set up standing instructions online?
+222,Net Banking,How can I open a fixed deposit through net banking?
+223,Net Banking,How can I book a recurring deposit online?
+224,Net Banking,How can I apply for a debit card via net banking?
+225,Net Banking,How can I block my card using net banking?
+226,Net Banking,How can I request a cheque book online?
+227,Net Banking,How can I stop a cheque payment online?
+228,Net Banking,How can I check my cheque status online?
+229,Net Banking,How can I pay my credit card bill via net banking?
+230,Net Banking,How can I download an interest certificate from net banking?
+231,Net Banking,How can I view my loan details in net banking?
+232,Net Banking,How can I log out of all net banking sessions?
+233,Net Banking,Is net banking safe to use on public Wi-Fi?
+234,Net Banking,How can I enable two-factor authentication on net banking?
+235,Net Banking,What is a virtual keyboard in net banking?
+236,Net Banking,Why is my net banking session timing out?
+237,Net Banking,Which browsers are supported for net banking?
+238,Net Banking,How can I register for net banking as a corporate user?
+239,Net Banking,How can I switch to a different net banking profile?
+240,Net Banking,How can I enable view-only access in net banking?
+241,Net Banking,How can I check my debit card details in net banking?
+242,Net Banking,How can I change my debit card PIN in net banking?
+243,Net Banking,How can I close my net banking access?
+244,Net Banking,What is the difference between net banking and mobile banking?
+245,Net Banking,How can I add a nominee through net banking?
+246,Net Banking,How can I view my tax statements online?
+247,Net Banking,How can I link my Aadhaar through net banking?
+248,Net Banking,How can I update my PAN in net banking?
+249,Net Banking,How can I request a demand draft online?
+250,Net Banking,How can I get an account balance certificate online?
+251,Fund Transfer,How long does NEFT or IMPS take?
+252,Fund Transfer,"What is the difference between NEFT, RTGS and IMPS?"
+253,Fund Transfer,What is the minimum and maximum limit for NEFT?
+254,Fund Transfer,What is the minimum amount for an RTGS transfer?
+255,Fund Transfer,What is the maximum IMPS transfer limit per day?
+256,Fund Transfer,What are the NEFT working hours?
+257,Fund Transfer,Is NEFT available 24x7?
+258,Fund Transfer,Is RTGS available on holidays?
+259,Fund Transfer,What are the charges for NEFT transfers?
+260,Fund Transfer,What are the charges for RTGS transfers?
+261,Fund Transfer,What are the charges for IMPS transfers?
+262,Fund Transfer,How can I transfer money to another bank account?
+263,Fund Transfer,How can I transfer money to a different account in the same bank?
+264,Fund Transfer,What details do I need to add a beneficiary?
+265,Fund Transfer,What is an IFSC code and how do I find it?
+266,Fund Transfer,What is a MICR code?
+267,Fund Transfer,What should I do if I transferred money to the wrong account?
+268,Fund Transfer,What should I do if my NEFT transaction failed?
+269,Fund Transfer,When will I get a refund for a failed NEFT transfer?
+270,Fund Transfer,What is a UTR number and where can I find it?
+271,Fund Transfer,How can I track my NEFT or RTGS transfer?
+272,Fund Transfer,What should I do if the beneficiary has not received the money?
+273,Fund Transfer,How can I schedule a future-dated transfer?
+274,Fund Transfer,How can I set up a recurring transfer?
+275,Fund Transfer,How can I transfer money abroad?
+276,Fund Transfer,What is SWIFT and how does it work?
+277,Fund Transfer,How long does an international transfer take?
+278,Fund Transfer,What are the charges for international wire transfers?
+279,Fund Transfer,What is the LRS limit for sending money abroad?
+280,Fund Transfer,How can I receive money from abroad?
+281,Fund Transfer,How can I send money using IMPS with a mobile number and MMID?
+282,Fund Transfer,What is MMID?
+283,Fund Transfer,How can I transfer money using an Aadhaar number?
+284,Fund Transfer,How can I get a demand draft?
+285,Fund Transfer,What is the difference between a demand draft and a pay order?
+286,Fund Transfer,How can I cancel a demand draft?
+287,Fund Transfer,How can I send money to a friend without adding a beneficiary?
+288,Fund Transfer,Can I transfer money from a joint account?
+289,Fund Transfer,Can I transfer money from a minor's account?
+290,Fund Transfer,How can I transfer money from my savings account to my loan account?
+291,Fund Transfer,What is the cut-off time for same-day transfers?
+292,Fund Transfer,Why did my transfer get rejected?
+293,Fund Transfer,Why is my transfer showing as pending?
+294,Fund Transfer,"What does a ""beneficiary bank not live"" error mean?"
+295,Fund Transfer,How can I get a transfer receipt?
+296,Fund Transfer,What is the daily fund transfer limit?
+297,Fund Transfer,How can I increase my fund transfer limit?
+298,Fund Transfer,Can I transfer money using a debit card?
+299,Fund Transfer,What is a bulk payment and how can I make it?
+300,Fund Transfer,How can I transfer money to a PPF or NPS account?
+301,Cards,How can I block my lost debit card?
+302,Cards,How can I apply for a new debit card?
+303,Cards,How long does it take to receive a new debit card?
+304,Cards,How can I activate my debit card?
+305,Cards,How can I generate a debit card PIN?
+306,Cards,How can I change my debit card PIN?
+307,Cards,What are the different types of debit cards?
+308,Cards,What is a contactless debit card?
+309,Cards,How can I enable tap-and-pay on my debit card?
+310,Cards,What is the limit for contactless payments without a PIN?
+311,Cards,How can I enable or disable online transactions on my card?
+312,Cards,How can I enable international transactions on my debit card?
+313,Cards,How can I set a spending limit on my card?
+314,Cards,What is the daily POS purchase limit?
+315,Cards,What is the daily online purchase limit?
+316,Cards,How can I get a replacement for my damaged debit card?
+317,Cards,How can I renew my expired debit card?
+318,Cards,What is the annual fee for a debit card?
+319,Cards,What are the benefits of a platinum debit card?
+320,Cards,Does my debit card offer reward points?
+321,Cards,How can I redeem debit card reward points?
+322,Cards,Does my debit card come with insurance cover?
+323,Cards,How can I claim debit card insurance?
+324,Cards,What is a virtual debit card?
+325,Cards,How can I create a virtual card for online shopping?
+326,Cards,What is a RuPay debit card?
+327,Cards,"What is the difference between Visa, Mastercard and RuPay?"
+328,Cards,What is a CVV and where can I find it?
+329,Cards,Why was my card declined at a store?
+330,Cards,Why was my online card payment declined?
+331,Cards,What should I do if my card was charged twice?
+332,Cards,How can I raise a chargeback dispute?
+333,Cards,How long does a chargeback take?
+334,Cards,What should I do if I see an unknown transaction on my card?
+335,Cards,How can I temporarily block my card?
+336,Cards,How can I unblock my debit card?
+337,Cards,How can I tokenise my card for online payments?
+338,Cards,What is card tokenisation?
+339,Cards,How can I remove my saved card from a merchant website?
+340,Cards,How can I link my debit card to a mobile wallet?
+341,Cards,How can I add my card to Google Pay or Apple Pay?
+342,Cards,How can I convert debit card purchases into EMI?
+343,Cards,What is a card-not-present transaction?
+344,Cards,How can I set up SMS alerts for card transactions?
+345,Cards,How do I know if my card is EMV chip enabled?
+346,Cards,What should I do if my card is not working at a POS machine?
+347,Cards,How can I get a debit card for my child?
+348,Cards,Can I have more than one debit card on one account?
+349,Cards,How can I check my debit card expiry date?
+350,Cards,What should I do if I did not receive my new card by post?
+351,Mobile Banking,How can I register for mobile banking?
+352,Mobile Banking,How can I download the bank's mobile app?
+353,Mobile Banking,How can I log in to the mobile banking app for the first time?
+354,Mobile Banking,What is an MPIN and how do I set it?
+355,Mobile Banking,How can I reset my MPIN?
+356,Mobile Banking,How can I change my app login PIN?
+357,Mobile Banking,How can I enable fingerprint login?
+358,Mobile Banking,How can I enable face unlock in the app?
+359,Mobile Banking,Why is the banking app not opening?
+360,Mobile Banking,"Why does the app say ""device not registered""?"
+361,Mobile Banking,How can I register a new phone for mobile banking?
+362,Mobile Banking,How can I deregister my old device?
+363,Mobile Banking,How can I check my balance using the mobile app?
+364,Mobile Banking,How can I check my balance by missed call?
+365,Mobile Banking,How can I check my balance via SMS banking?
+366,Mobile Banking,What is SMS banking and how do I register?
+367,Mobile Banking,What is USSD banking?
+368,Mobile Banking,How can I do banking on a feature phone?
+369,Mobile Banking,How can I transfer money using the mobile app?
+370,Mobile Banking,How can I pay bills in the mobile app?
+371,Mobile Banking,How can I recharge my mobile through the app?
+372,Mobile Banking,How can I book train or flight tickets through the app?
+373,Mobile Banking,How can I set up transaction alerts on my phone?
+374,Mobile Banking,How can I turn off promotional SMS from the bank?
+375,Mobile Banking,How can I update my mobile number registered with the bank?
+376,Mobile Banking,How can I update the app to the latest version?
+377,Mobile Banking,Is it safe to use the mobile banking app?
+378,Mobile Banking,What should I do if I lose my phone with the banking app installed?
+379,Mobile Banking,How can I block mobile banking access remotely?
+380,Mobile Banking,"Why am I getting a ""session expired"" error in the app?"
+381,Mobile Banking,How can I download my statement from the app?
+382,Mobile Banking,How can I raise a service request in the app?
+383,Mobile Banking,How can I chat with customer support in the app?
+384,Mobile Banking,How can I apply for a loan in the mobile app?
+385,Mobile Banking,How can I open an FD from the mobile app?
+386,Mobile Banking,How can I view my credit score in the app?
+387,Mobile Banking,How can I use the app to withdraw cash without a card?
+388,Mobile Banking,How can I scan a QR code in the banking app?
+389,Mobile Banking,How can I set up dark mode in the app?
+390,Mobile Banking,How can I change the app language?
+391,Mobile Banking,How can I manage my cards in the app?
+392,Mobile Banking,How can I view my investments in the app?
+393,Mobile Banking,Can I use the banking app without internet?
+394,Mobile Banking,How can I stop the app from logging me out so quickly?
+395,Mobile Banking,Why am I not receiving the OTP in the mobile app?
+396,Mobile Banking,Why does the app not work on a rooted phone?
+397,Mobile Banking,How can I add a nominee through the app?
+398,Mobile Banking,How can I apply for a cheque book in the app?
+399,Mobile Banking,How can I report a problem with the app?
+400,Mobile Banking,How can I delete my mobile banking registration?
+401,Fixed Deposit,How can I open a fixed deposit?
+402,Fixed Deposit,What is the minimum amount for a fixed deposit?
+403,Fixed Deposit,What is the current FD interest rate?
+404,Fixed Deposit,What is the FD interest rate for senior citizens?
+405,Fixed Deposit,How is interest calculated on a fixed deposit?
+406,Fixed Deposit,What is the difference between a cumulative and a non-cumulative FD?
+407,Fixed Deposit,What is a tax-saving fixed deposit?
+408,Fixed Deposit,What is the lock-in period for a tax-saving FD?
+409,Fixed Deposit,How much tax do I pay on FD interest?
+410,Fixed Deposit,What is TDS on fixed deposits?
+411,Fixed Deposit,How can I submit Form 15G or 15H?
+412,Fixed Deposit,How can I break my FD before maturity?
+413,Fixed Deposit,What is the penalty for premature FD withdrawal?
+414,Fixed Deposit,Can I take a loan against my FD?
+415,Fixed Deposit,What happens when my FD matures?
+416,Fixed Deposit,What is auto-renewal of an FD?
+417,Fixed Deposit,How can I turn off FD auto-renewal?
+418,Fixed Deposit,How can I check my FD maturity date?
+419,Fixed Deposit,How can I download an FD receipt?
+420,Fixed Deposit,What is an FD certificate?
+421,Fixed Deposit,Can I open a joint FD?
+422,Fixed Deposit,Can I open an FD for my minor child?
+423,Fixed Deposit,How can I add a nominee to my FD?
+424,Fixed Deposit,What is the maximum tenure of a fixed deposit?
+425,Fixed Deposit,What is the shortest tenure available for an FD?
+426,Fixed Deposit,How can I open an FD using my savings account balance?
+427,Fixed Deposit,What is a sweep-in FD?
+428,Fixed Deposit,What is a flexi fixed deposit?
+429,Fixed Deposit,How can I get the FD interest paid monthly?
+430,Fixed Deposit,How can I get the FD interest paid quarterly?
+431,Fixed Deposit,Is a fixed deposit safe?
+432,Fixed Deposit,Is an FD insured by DICGC?
+433,Fixed Deposit,What is the DICGC insurance limit?
+434,Fixed Deposit,What is the difference between an FD and an RD?
+435,Fixed Deposit,What is the difference between a bank FD and a company FD?
+436,Fixed Deposit,How can I compare FD rates across banks?
+437,Fixed Deposit,How can I open an NRI fixed deposit?
+438,Fixed Deposit,What is an NRE fixed deposit?
+439,Fixed Deposit,What is an NRO fixed deposit?
+440,Fixed Deposit,How can I renew my FD manually?
+441,Fixed Deposit,How can I change the maturity instructions of my FD?
+442,Fixed Deposit,How can I split my FD into smaller deposits?
+443,Fixed Deposit,How can I close an FD online?
+444,Fixed Deposit,What is an FD laddering strategy?
+445,Fixed Deposit,What are the benefits of a senior citizen FD scheme?
+446,Fixed Deposit,What is the 5-year tax saver FD under Section 80C?
+447,Fixed Deposit,Can I open an FD without a savings account?
+448,Fixed Deposit,What documents are needed to open an FD?
+449,Fixed Deposit,How can I get a duplicate FD receipt?
+450,Fixed Deposit,How can I transfer my FD to another branch?
+451,Recurring Deposit,How can I open a recurring deposit account?
+452,Recurring Deposit,What is the minimum monthly instalment for an RD?
+453,Recurring Deposit,What is the maximum RD tenure?
+454,Recurring Deposit,What is the current RD interest rate?
+455,Recurring Deposit,How is RD interest calculated?
+456,Recurring Deposit,What happens if I miss an RD instalment?
+457,Recurring Deposit,What is the penalty for a delayed RD instalment?
+458,Recurring Deposit,Can I pay RD instalments in advance?
+459,Recurring Deposit,Can I close my RD before maturity?
+460,Recurring Deposit,What is the penalty for premature RD closure?
+461,Recurring Deposit,Can I take a loan against my RD?
+462,Recurring Deposit,How can I set up auto-debit for RD instalments?
+463,Recurring Deposit,How can I check my RD balance?
+464,Recurring Deposit,How can I download my RD statement?
+465,Recurring Deposit,What happens when my RD matures?
+466,Recurring Deposit,Can I extend my RD tenure?
+467,Recurring Deposit,Can I open an RD for my child?
+468,Recurring Deposit,Can I open a joint RD account?
+469,Recurring Deposit,Can I open an RD online?
+470,Recurring Deposit,Is TDS deducted on RD interest?
+471,Recurring Deposit,Is RD interest taxable?
+472,Recurring Deposit,What is the difference between an RD and a SIP?
+473,Recurring Deposit,"Which is better, an RD or an FD?"
+474,Recurring Deposit,Can I increase my RD instalment amount?
+475,Recurring Deposit,Can I reduce my RD instalment amount?
+476,Recurring Deposit,Can NRIs open an RD account?
+477,Recurring Deposit,What is a flexi RD?
+478,Recurring Deposit,What is a post office RD?
+479,Recurring Deposit,What is the interest rate on a post office RD?
+480,Recurring Deposit,How can I add a nominee to my RD?
+481,Recurring Deposit,How can I transfer my RD to another branch?
+482,Recurring Deposit,How can I renew my RD after maturity?
+483,Recurring Deposit,"What is the RD maturity amount for ₹5,000 per month for 2 years?"
+484,Recurring Deposit,How can I calculate my RD maturity value?
+485,Recurring Deposit,What documents are required to open an RD?
+486,Recurring Deposit,Can I open an RD with ₹100 per month?
+487,Recurring Deposit,What is the senior citizen RD rate?
+488,Recurring Deposit,Can I have more than one RD account?
+489,Recurring Deposit,What is a recurring deposit passbook?
+490,Recurring Deposit,Can I withdraw part of my RD amount?
+491,Recurring Deposit,What is the compounding frequency in an RD?
+492,Recurring Deposit,How do I know when my RD instalment is due?
+493,Recurring Deposit,What if my RD auto-debit fails?
+494,Recurring Deposit,What is an RD certificate?
+495,Recurring Deposit,How can I link my RD to my salary account?
+496,Recurring Deposit,Can I open a tax-saving RD?
+497,Recurring Deposit,Can I pledge my RD as security?
+498,Recurring Deposit,What happens to my RD if the account holder dies?
+499,Recurring Deposit,How can I change my RD tenure?
+500,Recurring Deposit,What is the grace period for RD instalments?
+501,KYC,What is KYC and why is it required?
+502,KYC,What documents are accepted for KYC?
+503,KYC,How can I complete KYC online?
+504,KYC,What is video KYC?
+505,KYC,How can I do e-KYC using Aadhaar?
+506,KYC,How can I update my KYC details?
+507,KYC,How often do I need to update my KYC?
+508,KYC,What happens if my KYC is not updated?
+509,KYC,Why was my account frozen due to KYC?
+510,KYC,How can I unfreeze my account after KYC?
+511,KYC,What is re-KYC?
+512,KYC,Can I do KYC without visiting a branch?
+513,KYC,Is Aadhaar mandatory for KYC?
+514,KYC,What is a CKYC number?
+515,KYC,How can I find my CKYC number?
+516,KYC,What is a PAN and why is it needed for a bank account?
+517,KYC,What if I do not have a PAN card?
+518,KYC,What is Form 60?
+519,KYC,Can I use a driving licence for KYC?
+520,KYC,Can I use a passport as address proof?
+521,KYC,How can I update my address proof?
+522,KYC,How can I change my name in bank records?
+523,KYC,How can I correct my date of birth in bank records?
+524,KYC,How can I update my photo in KYC?
+525,KYC,How can I update my signature in bank records?
+526,KYC,What is a self-attested document?
+527,KYC,Is a utility bill valid for address proof?
+528,KYC,Is a voter ID valid for KYC?
+529,KYC,Is an NREGA job card valid for KYC?
+530,KYC,How can NRIs complete KYC?
+531,KYC,How can I complete KYC for a minor's account?
+532,KYC,What is a KYC acknowledgement?
+533,KYC,How can I check my KYC status?
+534,KYC,How can I fix a name mismatch between Aadhaar and PAN?
+535,KYC,How can I link my mobile number with Aadhaar for KYC?
+536,KYC,What is DigiLocker and how can I use it for KYC?
+537,KYC,What is Aadhaar masking?
+538,KYC,What is a small account with relaxed KYC?
+539,KYC,What is the limit on a small account?
+540,KYC,What is Aadhaar OTP-based KYC?
+541,KYC,How can I complete KYC for a joint account?
+542,KYC,How can I complete KYC for a business account?
+543,KYC,What is beneficial ownership in KYC?
+544,KYC,What is AML and how does it relate to KYC?
+545,KYC,Why does the bank ask about my source of income?
+546,KYC,Why does the bank ask for my occupation details?
+547,KYC,How can I do KYC if my Aadhaar is not linked to my mobile?
+548,KYC,Is a ration card valid for KYC?
+549,KYC,Can I use a PAN card as the only proof?
+550,KYC,How can I submit KYC documents through the mobile app?
+551,Cheque,How can I request a cheque book?
+552,Cheque,How many cheque leaves are in a cheque book?
+553,Cheque,How long does it take to receive a cheque book?
+554,Cheque,How can I fill out a cheque correctly?
+555,Cheque,What is a crossed cheque?
+556,Cheque,What is an account payee cheque?
+557,Cheque,What is a bearer cheque?
+558,Cheque,What is an order cheque?
+559,Cheque,What is a post-dated cheque?
+560,Cheque,What is a stale cheque?
+561,Cheque,What is the validity period of a cheque?
+562,Cheque,What is cheque truncation (CTS)?
+563,Cheque,How long does cheque clearing take?
+564,Cheque,How can I deposit a cheque?
+565,Cheque,How can I deposit a cheque through the mobile app?
+566,Cheque,Why was my cheque dishonoured?
+567,Cheque,What are the charges for a bounced cheque?
+568,Cheque,What is the penalty for cheque bounce under Section 138?
+569,Cheque,What should I do if my cheque bounces?
+570,Cheque,How can I stop payment on a cheque?
+571,Cheque,What is the charge for a stop-payment instruction?
+572,Cheque,What should I do if I lose my cheque book?
+573,Cheque,How can I cancel a cheque?
+574,Cheque,How can I correct a mistake on a cheque?
+575,Cheque,What happens if the amount in words and figures differ?
+576,Cheque,Can I make a cheque payable to cash?
+577,Cheque,What is a self cheque?
+578,Cheque,What is a cancelled cheque and why is it needed?
+579,Cheque,Why do I need to give a cancelled cheque for a loan?
+580,Cheque,How can I check the status of my cheque deposit?
+581,Cheque,What is a multi-city cheque?
+582,Cheque,Is there a limit on the value of a cheque?
+583,Cheque,What is Positive Pay for cheques?
+584,Cheque,How can I use the Positive Pay System?
+585,Cheque,What is a banker's cheque?
+586,Cheque,What is a cashier's cheque?
+587,Cheque,What is the difference between a cheque and a demand draft?
+588,Cheque,Can I deposit a cheque issued by a different bank?
+589,Cheque,Can a third party deposit my cheque?
+590,Cheque,Can I deposit a cheque in a joint account?
+591,Cheque,Can a minor issue a cheque?
+592,Cheque,What is an e-cheque?
+593,Cheque,How can I verify a cheque's authenticity?
+594,Cheque,What are the security features of a cheque?
+595,Cheque,Can I issue a cheque without a signature?
+596,Cheque,What if my signature does not match on the cheque?
+597,Cheque,What is a mutilated cheque?
+598,Cheque,How can I get a cheque return memo?
+599,Cheque,What is the minimum balance required to issue cheques?
+600,Cheque,How can I order a personalised cheque book?
+601,Credit Card,How can I apply for a credit card?
+602,Credit Card,What is the eligibility for a credit card?
+603,Credit Card,What documents are required for a credit card?
+604,Credit Card,How can I check my credit card application status?
+605,Credit Card,How can I activate my credit card?
+606,Credit Card,How can I set or change my credit card PIN?
+607,Credit Card,How can I pay my credit card bill?
+608,Credit Card,What is the minimum amount due?
+609,Credit Card,What is the credit card billing cycle?
+610,Credit Card,What is the grace period on a credit card?
+611,Credit Card,How is credit card interest calculated?
+612,Credit Card,What is the annual percentage rate (APR) on credit cards?
+613,Credit Card,What are the late payment charges on a credit card?
+614,Credit Card,How can I increase my credit limit?
+615,Credit Card,How can I check my available credit limit?
+616,Credit Card,How can I convert purchases to EMI?
+617,Credit Card,How can I withdraw cash from my credit card?
+618,Credit Card,What are the cash advance charges?
+619,Credit Card,How can I block my lost credit card?
+620,Credit Card,How can I get a replacement credit card?
+621,Credit Card,What is a credit card statement?
+622,Credit Card,How can I download my credit card statement?
+623,Credit Card,How do reward points work?
+624,Credit Card,How can I redeem my credit card reward points?
+625,Credit Card,What is cashback on credit cards?
+626,Credit Card,What is a lifetime free credit card?
+627,Credit Card,What is the annual fee on credit cards?
+628,Credit Card,How can I get my annual fee waived?
+629,Credit Card,What is a secured credit card?
+630,Credit Card,How can I get a credit card against a fixed deposit?
+631,Credit Card,What is an add-on credit card?
+632,Credit Card,How can I add a family member to my credit card?
+633,Credit Card,How can I close my credit card?
+634,Credit Card,How can I dispute a credit card transaction?
+635,Credit Card,What is a balance transfer on a credit card?
+636,Credit Card,What is a credit utilisation ratio?
+637,Credit Card,How does a credit card affect my CIBIL score?
+638,Credit Card,What is a contactless credit card?
+639,Credit Card,How can I use my credit card abroad?
+640,Credit Card,What is a foreign currency markup fee?
+641,Credit Card,What is a fuel surcharge waiver?
+642,Credit Card,What is airport lounge access on credit cards?
+643,Credit Card,How can I link my credit card to UPI?
+644,Credit Card,What is a virtual credit card?
+645,Credit Card,What happens if I do not pay my credit card bill?
+646,Credit Card,Can I pay my credit card bill using another credit card?
+647,Credit Card,What is credit card auto-debit?
+648,Credit Card,How can I pay my credit card bill using UPI?
+649,Credit Card,What are the types of credit cards?
+650,Credit Card,What is the difference between a debit card and a credit card?
+651,Home Loan,How can I apply for a home loan?
+652,Home Loan,What is the eligibility for a home loan?
+653,Home Loan,What documents are required for a home loan?
+654,Home Loan,What is the current home loan interest rate?
+655,Home Loan,How much home loan can I get on my salary?
+656,Home Loan,What is the maximum home loan tenure?
+657,Home Loan,What is the maximum loan-to-value ratio for a home loan?
+658,Home Loan,How much down payment is required for a home loan?
+659,Home Loan,What is a pre-approved home loan?
+660,Home Loan,How is a home loan EMI calculated?
+661,Home Loan,What is the processing fee for a home loan?
+662,Home Loan,What are the prepayment charges on a home loan?
+663,Home Loan,How can I part-prepay my home loan?
+664,Home Loan,How can I foreclose my home loan?
+665,Home Loan,How can I transfer my home loan to another bank?
+666,Home Loan,What is the difference between fixed and floating rates for home loans?
+667,Home Loan,What is a repo-linked home loan rate?
+668,Home Loan,What is the tax benefit on a home loan?
+669,Home Loan,What is the deduction under Section 24(b)?
+670,Home Loan,What is the deduction under Section 80C for home loan principal?
+671,Home Loan,Can I claim a tax benefit on a joint home loan?
+672,Home Loan,What is the PMAY subsidy scheme?
+673,Home Loan,How can I apply for a PMAY subsidy?
+674,Home Loan,What is a home loan balance transfer?
+675,Home Loan,What is a top-up on a home loan?
+676,Home Loan,What is a home construction loan?
+677,Home Loan,What is a home extension loan?
+678,Home Loan,What is a home improvement loan?
+679,Home Loan,What is a plot purchase loan?
+680,Home Loan,Can I get a home loan for an under-construction property?
+681,Home Loan,What is a pre-EMI?
+682,Home Loan,What is a loan disbursement schedule?
+683,Home Loan,What is a loan sanction letter?
+684,Home Loan,What is a property valuation report?
+685,Home Loan,What is legal verification of a property?
+686,Home Loan,What is home loan insurance?
+687,Home Loan,Is home loan insurance mandatory?
+688,Home Loan,What is a home loan with an overdraft facility?
+689,Home Loan,Can NRIs apply for a home loan?
+690,Home Loan,Can I get a home loan with a low CIBIL score?
+691,Home Loan,How can I get a home loan with a co-applicant?
+692,Home Loan,What is an EMI holiday on a home loan?
+693,Home Loan,How can I reduce my home loan tenure?
+694,Home Loan,How can I reduce my home loan interest rate?
+695,Home Loan,What happens if I default on a home loan?
+696,Home Loan,What is a home loan NOC?
+697,Home Loan,How can I get my property documents back after loan closure?
+698,Home Loan,What is a home loan statement?
+699,Home Loan,What is a home loan interest certificate?
+700,Home Loan,Can I take a second home loan?
+701,Education Loan,How can I apply for an education loan?
+702,Education Loan,What is the eligibility for an education loan?
+703,Education Loan,What documents are required for an education loan?
+704,Education Loan,What is the interest rate on an education loan?
+705,Education Loan,What is the maximum education loan amount?
+706,Education Loan,Which courses are eligible for an education loan?
+707,Education Loan,Can I get an education loan for studying abroad?
+708,Education Loan,Is collateral required for an education loan?
+709,Education Loan,What is the education loan amount available without collateral?
+710,Education Loan,Who can be a co-applicant for an education loan?
+711,Education Loan,What expenses are covered under an education loan?
+712,Education Loan,Are living expenses covered in an education loan?
+713,Education Loan,What is the moratorium period for an education loan?
+714,Education Loan,When do I start repaying my education loan?
+715,Education Loan,What is the repayment period for an education loan?
+716,Education Loan,How is an education loan EMI calculated?
+717,Education Loan,Can I pay interest during the moratorium?
+718,Education Loan,What is simple interest during the study period?
+719,Education Loan,What is the processing fee for an education loan?
+720,Education Loan,How can I prepay my education loan?
+721,Education Loan,Are there prepayment penalties on education loans?
+722,Education Loan,What is the tax benefit on education loan interest?
+723,Education Loan,What is Section 80E?
+724,Education Loan,How long can I claim a tax deduction under Section 80E?
+725,Education Loan,What is the Vidyalakshmi portal?
+726,Education Loan,What is the CSIS interest subsidy scheme?
+727,Education Loan,What is the Padho Pardesh scheme?
+728,Education Loan,What is the credit guarantee fund for education loans?
+729,Education Loan,How can I check my education loan application status?
+730,Education Loan,How long does education loan approval take?
+731,Education Loan,Can I get an education loan after admission?
+732,Education Loan,Can I get a loan for coaching classes?
+733,Education Loan,Can I get a loan for a skill development course?
+734,Education Loan,Can I get an education loan for a diploma course?
+735,Education Loan,Can I get a loan for an online course?
+736,Education Loan,Can I get an education loan for an MBA?
+737,Education Loan,Can I get an education loan for engineering?
+738,Education Loan,How is the education loan disbursed to the college?
+739,Education Loan,What happens to my loan if I fail a semester?
+740,Education Loan,What if I discontinue my course?
+741,Education Loan,What if I do not get a job after my course?
+742,Education Loan,Can I move my education loan from one bank to another?
+743,Education Loan,Can I get a top-up education loan?
+744,Education Loan,What happens if the co-applicant dies?
+745,Education Loan,Is there a special interest rate for girl students?
+746,Education Loan,Is an education loan available for part-time courses?
+747,Education Loan,How can I get an education loan with a low CIBIL score?
+748,Education Loan,How can I get a statement for my education loan?
+749,Education Loan,How can I close my education loan?
+750,Education Loan,What is a loan certificate for visa purposes?
+751,Insurance,What types of insurance does the bank offer?
+752,Insurance,How can I buy life insurance through my bank?
+753,Insurance,How can I buy health insurance from my bank?
+754,Insurance,What is term insurance?
+755,Insurance,What is the difference between term and endowment plans?
+756,Insurance,What is a ULIP?
+757,Insurance,How can I buy motor insurance through the bank?
+758,Insurance,How can I buy travel insurance?
+759,Insurance,What is the PMJJBY scheme?
+760,Insurance,What is the PMSBY scheme?
+761,Insurance,What is the premium for PMSBY?
+762,Insurance,How can I enrol in the Atal Pension Yojana?
+763,Insurance,What is the Ayushman Bharat scheme?
+764,Insurance,How can I claim insurance?
+765,Insurance,How can I check my policy status?
+766,Insurance,How can I pay my insurance premium through the bank?
+767,Insurance,How can I set up auto-debit for insurance premiums?
+768,Insurance,What is a grace period for premium payments?
+769,Insurance,What happens if I miss a premium payment?
+770,Insurance,How can I revive a lapsed policy?
+771,Insurance,What is a free-look period?
+772,Insurance,How can I cancel my insurance policy?
+773,Insurance,How can I get a refund on a cancelled policy?
+774,Insurance,What is a nominee in an insurance policy?
+775,Insurance,How can I change my nominee in a policy?
+776,Insurance,How can I download my policy document?
+777,Insurance,What is a sum assured?
+778,Insurance,What is a claim settlement ratio?
+779,Insurance,What is cashless hospitalisation?
+780,Insurance,What is a network hospital?
+781,Insurance,How can I port my health insurance?
+782,Insurance,What is a top-up health plan?
+783,Insurance,What is a family floater plan?
+784,Insurance,What is a waiting period in health insurance?
+785,Insurance,What is a pre-existing disease clause?
+786,Insurance,What is a no-claim bonus?
+787,Insurance,What is home insurance?
+788,Insurance,What is loan protection insurance?
+789,Insurance,Is credit life insurance mandatory for loans?
+790,Insurance,What is accident insurance cover with a debit card?
+791,Insurance,How can I claim card-linked insurance?
+792,Insurance,What is cyber insurance for bank fraud?
+793,Insurance,What is an annuity plan?
+794,Insurance,What is a child education plan?
+795,Insurance,What is a pension plan?
+796,Insurance,What is a critical illness plan?
+797,Insurance,What is a personal accident cover?
+798,Insurance,What is a deductible in insurance?
+799,Insurance,What is a co-payment in health insurance?
+800,Insurance,How can I compare insurance plans?
+801,Investments,How can I open a demat account through my bank?
+802,Investments,What is a demat account?
+803,Investments,What is a trading account?
+804,Investments,How can I invest in mutual funds through the bank?
+805,Investments,What is a SIP?
+806,Investments,How can I start a SIP?
+807,Investments,How can I stop or pause a SIP?
+808,Investments,What is the minimum amount for a SIP?
+809,Investments,What is NAV?
+810,Investments,What is an ELSS fund?
+811,Investments,What is the lock-in period for ELSS?
+812,Investments,What is the difference between direct and regular plans?
+813,Investments,What is an expense ratio?
+814,Investments,What is a debt mutual fund?
+815,Investments,What is a liquid fund?
+816,Investments,What is PPF?
+817,Investments,How can I open a PPF account?
+818,Investments,What is the current PPF interest rate?
+819,Investments,What is the maximum deposit in PPF per year?
+820,Investments,What is the PPF lock-in period?
+821,Investments,Can I withdraw from PPF before maturity?
+822,Investments,What is Sukanya Samriddhi Yojana?
+823,Investments,How can I open an SSY account?
+824,Investments,What is NPS?
+825,Investments,How can I open an NPS account?
+826,Investments,What is the tax benefit under NPS?
+827,Investments,What is the National Savings Certificate?
+828,Investments,What is the Senior Citizens Savings Scheme?
+829,Investments,What are Sovereign Gold Bonds?
+830,Investments,How can I buy Sovereign Gold Bonds?
+831,Investments,What is digital gold?
+832,Investments,What are government bonds?
+833,Investments,What is an RBI Retail Direct account?
+834,Investments,How can I buy T-bills?
+835,Investments,What are corporate bonds?
+836,Investments,What are tax-free bonds?
+837,Investments,How can I apply for an IPO through UPI?
+838,Investments,What is ASBA?
+839,Investments,How can I apply for an IPO using net banking?
+840,Investments,How can I link my bank account to my demat account?
+841,Investments,What is the stock market?
+842,Investments,What is the difference between equity and debt?
+843,Investments,What is diversification?
+844,Investments,What is risk profiling?
+845,Investments,What is an index fund?
+846,Investments,What is an ETF?
+847,Investments,How can I check my investment portfolio?
+848,Investments,How can I get a capital gains statement?
+849,Investments,How is capital gains tax calculated?
+850,Investments,What is the Section 80C limit?
+851,Fraud & Security,What should I do if I get a call asking for my OTP?
+852,Fraud & Security,What is phishing?
+853,Fraud & Security,What is vishing?
+854,Fraud & Security,What is smishing?
+855,Fraud & Security,How can I identify a fake banking website?
+856,Fraud & Security,How can I identify a fake banking app?
+857,Fraud & Security,What should I do if I clicked on a suspicious link?
+858,Fraud & Security,What should I do if I shared my OTP by mistake?
+859,Fraud & Security,How can I report a cyber fraud?
+860,Fraud & Security,What is the national cybercrime helpline number in India?
+861,Fraud & Security,How can I file a complaint on the national cybercrime portal?
+862,Fraud & Security,What is the zero liability policy for unauthorised transactions?
+863,Fraud & Security,How soon should I report an unauthorised transaction?
+864,Fraud & Security,How can I get a refund for fraudulent transactions?
+865,Fraud & Security,What is SIM swap fraud?
+866,Fraud & Security,How can I protect myself from SIM swap fraud?
+867,Fraud & Security,What is a QR code scam?
+868,Fraud & Security,Why should I never scan a QR code to receive money?
+869,Fraud & Security,What is a fake customer care number scam?
+870,Fraud & Security,What is a remote access app scam?
+871,Fraud & Security,Why should I never install screen-sharing apps at a caller's request?
+872,Fraud & Security,What is a fake KYC update scam?
+873,Fraud & Security,What is a lottery or prize scam?
+874,Fraud & Security,What is a job offer scam?
+875,Fraud & Security,What is a loan app fraud?
+876,Fraud & Security,What is card skimming?
+877,Fraud & Security,What is shoulder surfing?
+878,Fraud & Security,How can I create a strong banking password?
+879,Fraud & Security,How often should I change my password?
+880,Fraud & Security,Should I use the same password for multiple accounts?
+881,Fraud & Security,How can I enable two-factor authentication?
+882,Fraud & Security,What is a security question?
+883,Fraud & Security,How can I check my login history?
+884,Fraud & Security,How can I lock my account after a suspected breach?
+885,Fraud & Security,How can I set transaction alerts to detect fraud early?
+886,Fraud & Security,Is public Wi-Fi safe for banking?
+887,Fraud & Security,Is it safe to save card details on websites?
+888,Fraud & Security,What is a secure website (HTTPS)?
+889,Fraud & Security,How can I verify that a caller is from my bank?
+890,Fraud & Security,Does the bank ever ask for my PIN or CVV?
+891,Fraud & Security,What is an unauthorised mandate?
+892,Fraud & Security,What is a mule account?
+893,Fraud & Security,What happens if my account is used for fraud without my knowledge?
+894,Fraud & Security,How can I get my account unfrozen after a fraud investigation?
+895,Fraud & Security,What is an account freeze by the police?
+896,Fraud & Security,How can I secure my phone for banking?
+897,Fraud & Security,Should I use a screen lock on my phone?
+898,Fraud & Security,What is device binding in banking apps?
+899,Fraud & Security,What is malware?
+900,Fraud & Security,How can I check if an SMS is from my bank?
+901,Customer Support,How can I contact customer care?
+902,Customer Support,What is the bank's toll-free number?
+903,Customer Support,What are the customer care working hours?
+904,Customer Support,How can I chat with a bank representative?
+905,Customer Support,How can I email the bank?
+906,Customer Support,How can I find my nearest branch?
+907,Customer Support,What are the branch working hours?
+908,Customer Support,What are the bank holidays this month?
+909,Customer Support,Are banks open on the second and fourth Saturday?
+910,Customer Support,How can I book an appointment at a branch?
+911,Customer Support,How can I raise a complaint?
+912,Customer Support,How can I track my complaint?
+913,Customer Support,What is the turnaround time for complaint resolution?
+914,Customer Support,How can I escalate a complaint?
+915,Customer Support,Who is the nodal officer?
+916,Customer Support,Who is the principal nodal officer?
+917,Customer Support,What is the grievance redressal process?
+918,Customer Support,How can I approach the Banking Ombudsman?
+919,Customer Support,What is the RBI Integrated Ombudsman Scheme?
+920,Customer Support,How can I file a complaint with the RBI?
+921,Customer Support,What is the compensation for a delayed refund?
+922,Customer Support,What is the turnaround time for failed transaction reversal?
+923,Customer Support,How can I give feedback about the bank?
+924,Customer Support,How can I provide feedback on a branch visit?
+925,Customer Support,How can I request a callback from the bank?
+926,Customer Support,How can I speak to a relationship manager?
+927,Customer Support,How can I get a relationship manager assigned?
+928,Customer Support,How can I request a document from the bank?
+929,Customer Support,How can I get a copy of a deposited cheque?
+930,Customer Support,How can I get a certificate from the bank?
+931,Customer Support,How can I request a statement for the past 5 years?
+932,Customer Support,How can I get a bank reference letter?
+933,Customer Support,How can I get a signature attestation?
+934,Customer Support,How can I get a banker's certificate for a visa?
+935,Customer Support,How can I change my nominee details?
+936,Customer Support,How can I report the death of an account holder?
+937,Customer Support,What is the process for claiming a deceased person's account?
+938,Customer Support,How can a legal heir claim an account?
+939,Customer Support,What is a succession certificate?
+940,Customer Support,What are unclaimed deposits?
+941,Customer Support,How can I find unclaimed deposits?
+942,Customer Support,What is the UDGAM portal?
+943,Customer Support,How can I update my contact details?
+944,Customer Support,What is doorstep banking?
+945,Customer Support,How can senior citizens get doorstep banking?
+946,Customer Support,How can I get banking services in my language?
+947,Customer Support,How can I get accessible banking services for disabilities?
+948,Customer Support,Does the bank have a WhatsApp banking service?
+949,Customer Support,How can I use the bank's chatbot?
+950,Customer Support,What services can I get through phone banking?
+951,Charges & Fees,What is the charge for an NEFT transfer?
+952,Charges & Fees,What is the charge for an RTGS transfer?
+953,Charges & Fees,What is the charge for an IMPS transfer?
+954,Charges & Fees,What is the charge for a demand draft?
+955,Charges & Fees,What is the charge for a cheque book?
+956,Charges & Fees,What is the charge for a duplicate passbook?
+957,Charges & Fees,What is the charge for a duplicate account statement?
+958,Charges & Fees,What is the charge for a cheque return memo?
+959,Charges & Fees,What is the charge for a bounced cheque?
+960,Charges & Fees,What is the charge for an ATM card replacement?
+961,Charges & Fees,What is the charge for a debit card annual fee?
+962,Charges & Fees,What is the charge for an SMS alert service?
+963,Charges & Fees,What is the penalty for not maintaining the minimum balance?
+964,Charges & Fees,What is the charge for a cash deposit above the free limit?
+965,Charges & Fees,What is the charge for a cash withdrawal above the free limit?
+966,Charges & Fees,What is the charge for a non-home branch transaction?
+967,Charges & Fees,What is the charge for an international ATM withdrawal?
+968,Charges & Fees,What is the charge for a foreign currency transaction?
+969,Charges & Fees,What is the charge for a locker rental?
+970,Charges & Fees,What is the charge for a signature attestation?
+971,Charges & Fees,What is the charge for a balance certificate?
+972,Charges & Fees,What is the charge for an interest certificate?
+973,Charges & Fees,What is the charge for an address change request?
+974,Charges & Fees,What is the charge for loan processing?
+975,Charges & Fees,What is the charge for loan prepayment?
+976,Charges & Fees,What is the charge for loan foreclosure?
+977,Charges & Fees,What is the charge for a loan statement?
+978,Charges & Fees,What is the charge for a loan NOC?
+979,Charges & Fees,What is the charge for a credit card annual fee?
+980,Charges & Fees,What is the charge for a credit card late payment?
+981,Charges & Fees,What is the charge for a credit card cash advance?
+982,Charges & Fees,What is the penalty for exceeding the credit card limit?
+983,Charges & Fees,What is the charge for a credit card replacement?
+984,Charges & Fees,What is the charge for credit card EMI conversion?
+985,Charges & Fees,What is the charge for closing an account within a year?
+986,Charges & Fees,What is the charge for keeping an inactive account?
+987,Charges & Fees,What is the charge for debit card PIN regeneration?
+988,Charges & Fees,What is the charge for an overdraft facility?
+989,Charges & Fees,What is the charge for a bank guarantee?
+990,Charges & Fees,What is the charge for a letter of credit?
+991,Charges & Fees,What is the charge for an inward remittance?
+992,Charges & Fees,What is the charge for an outward remittance?
+993,Charges & Fees,What is the charge for cheque collection?
+994,Charges & Fees,What is the charge for an outstation cheque?
+995,Charges & Fees,What is the penalty for losing a locker key?
+996,Charges & Fees,What is the charge for a bulk cash deposit?
+997,Charges & Fees,What is the charge for a statement sent by post?
+998,Charges & Fees,What is the charge for a duplicate FD receipt?
+999,Charges & Fees,What is the charge for a card-not-present transaction?
+1000,Charges & Fees,What is the charge for a standing instruction?

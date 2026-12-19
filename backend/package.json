@@ -1,0 +1,12 @@
+{
+  "name": "bankassist-demo-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo chat API for the BankAssist banking chatbot",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
